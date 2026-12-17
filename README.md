@@ -1,4 +1,20 @@
-# PyORBIT 12 fast
+# PyORBIT 12 fast (archived)
+
+> [!IMPORTANT]
+> **This repository is archived.** Its improvements are now part of PyORBIT itself. They were merged
+> into upstream PyORBIT with pull request
+> [LucaMalavolta/PyORBIT#100](https://github.com/LucaMalavolta/PyORBIT/pull/100) on 15 December 2026
+> and first released in **PyORBIT 12.1.0** on 15 December 2026 (`pip install --upgrade pyorbit-package`).
+> Every commit of this repository is included there, together with the updates made for the merge
+> (brought up to date with PyORBIT 12.0.7, plus fixes and more tests).
+>
+> - **To use the speed-ups:** install PyORBIT 12.1.0 or later. The options are described in upstream's
+>   [FAST.md](https://github.com/LucaMalavolta/PyORBIT/blob/main/FAST.md) and
+>   [docs/code_speed_up.md](https://github.com/LucaMalavolta/PyORBIT/blob/main/docs/code_speed_up.md).
+> - **For new changes:** they go to upstream PyORBIT as pull requests from the fork
+>   [jinglinzhao/PyORBIT-fast](https://github.com/jinglinzhao/PyORBIT-fast).
+> - **This repository** stays read-only as a record of the PyORBIT 12.0.1-based version. The text
+>   below describes that version and is not updated.
 
 > **An unofficial, speed-focused fork of [PyORBIT](https://github.com/LucaMalavolta/PyORBIT) 12.0.1
 > by Luca Malavolta.** It uses the same models and configuration files and gives the same results,
